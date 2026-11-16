@@ -1,10 +1,61 @@
 {
-  "updatedAt": "2026-11-09T19:42:06.386681+00:00",
+  "updatedAt": "2026-11-16T19:28:15.799777+00:00",
   "panels": {
     "ebullicion": {
       "title": "En ebullicion esta semana",
       "subtitle": "Links curados por el equipo en #ideas-trends-reels-tiktoks (ultimos 7 dias)",
-      "items": []
+      "items": [
+        {
+          "state": "hot",
+          "title": "estreno del GTA 6 el 19 de nov",
+          "desc": "Marisol compartio: estreno del GTA 6 el 19 de nov",
+          "tags": "Instagram - Compartido por Marisol - Hoy",
+          "source": {
+            "label": "Instagram (via Slack)",
+            "url": "https://www.instagram.com/p/Dfz8zvTFVm5/?cplk=NXlseGFxaDBuY3l5"
+          }
+        },
+        {
+          "state": "hot",
+          "title": "caída de outlook jajd",
+          "desc": "Marisol compartio: caída de outlook jajd",
+          "tags": "Instagram - Compartido por Marisol - Hace 3d",
+          "source": {
+            "label": "Instagram (via Slack)",
+            "url": "https://www.instagram.com/reel/Dfr-mf0RICP/?psln=cTd0MWU3am0wYWZs"
+          }
+        },
+        {
+          "state": "hot",
+          "title": "para cafe martinezz",
+          "desc": "Melina compartio: para cafe martinezz",
+          "tags": "Instagram - Compartido por Melina - Hace 3d",
+          "source": {
+            "label": "Instagram (via Slack)",
+            "url": "https://www.instagram.com/reels/DdYaiTmSuiw/"
+          }
+        },
+        {
+          "state": "hot",
+          "title": "está todo hecho con IA “humor literal” muuy mexicano jajjas",
+          "desc": "Marisol compartio: está todo hecho con IA “humor literal” muuy mexicano jajjas",
+          "tags": "Instagram - Compartido por Marisol - Hace 6d",
+          "source": {
+            "label": "Instagram (via Slack)",
+            "url": "https://www.instagram.com/reel/DfVBdoNOCH2/?utm_source=ig_web_copy_link&amp;cplk=NTc4MTIwNjQ2YQ=="
+          }
+        },
+        {
+          "state": "hot",
+          "title": "Link compartido por Toto",
+          "desc": "Compartido por Toto sin comentario adicional.",
+          "tags": "Instagram - Compartido por Toto - Hace 6d",
+          "source": {
+            "label": "Instagram (via Slack)",
+            "url": "https://www.instagram.com/reel/DeW8JoZB9pJ/?srtk=MTQyc2ViZW85ZGhxbQ=="
+          }
+        }
+      ]
     },
     "gestacion": {
       "title": "En gestacion - Compartido hace 1-4 semanas",
@@ -14,7 +65,7 @@
           "state": "rising",
           "title": "para que café martínez contesteee",
           "desc": "Melina compartio: para que café martínez contesteee",
-          "tags": "TikTok - Compartido por Melina - Hace 14d",
+          "tags": "TikTok - Compartido por Melina - Hace 21d",
           "source": {
             "label": "TikTok (via Slack)",
             "url": "https://vt.tiktok.com/ZSg42rCVK/"
@@ -24,7 +75,7 @@
           "state": "rising",
           "title": "me encontré esta dinámica más de una vez ya, me causa mucha gracia",
           "desc": "Verito compartio: me encontré esta dinámica más de una vez ya, me causa mucha gracia",
-          "tags": "Instagram - Compartido por Verito - Hace 16d",
+          "tags": "Instagram - Compartido por Verito - Hace 23d",
           "source": {
             "label": "Instagram (via Slack)",
             "url": "https://www.instagram.com/reel/DdpHFvBoagW/?cplk=bjd0N2dmYzQ1Zjlt"
@@ -34,7 +85,7 @@
           "state": "rising",
           "title": "juegooo",
           "desc": "Pili Gomez compartio: juegooo",
-          "tags": "Instagram - Compartido por Pili Gomez - Hace 16d",
+          "tags": "Instagram - Compartido por Pili Gomez - Hace 23d",
           "source": {
             "label": "Instagram (via Slack)",
             "url": "https://www.instagram.com/p/Dez_DW-tRLC/"
@@ -44,7 +95,7 @@
           "state": "rising",
           "title": "Para Café Martinez / Dufi también",
           "desc": "Mary compartio: Para Café Martinez / Dufi también",
-          "tags": "Web - Compartido por Mary - Hace 20d",
+          "tags": "Web - Compartido por Mary - Hace 27d",
           "source": {
             "label": "Web (via Slack)",
             "url": "https://ar.pinterest.com/pin/1044975919822818688/"
@@ -54,7 +105,7 @@
           "state": "rising",
           "title": "Para Café Martinez / Dufi también",
           "desc": "Mary compartio: Para Café Martinez / Dufi también",
-          "tags": "Web - Compartido por Mary - Hace 20d",
+          "tags": "Web - Compartido por Mary - Hace 27d",
           "source": {
             "label": "Web (via Slack)",
             "url": "https://ar.pinterest.com/pin/1036602039304449332/"
@@ -64,40 +115,10 @@
           "state": "rising",
           "title": "estoy viendo mucho este trend -",
           "desc": "Mica compartio: estoy viendo mucho este trend -",
-          "tags": "TikTok - Compartido por Mica - Hace 20d",
+          "tags": "TikTok - Compartido por Mica - Hace 27d",
           "source": {
             "label": "TikTok (via Slack)",
             "url": "https://vt.tiktok.com/ZSgksHFQB/"
-          }
-        },
-        {
-          "state": "rising",
-          "title": "¿Por qué es tendencia? (@porquetendencia) on X",
-          "desc": "Marisol compartio: Ya vieron esto: Podemos hacer algún producto que vuele??",
-          "tags": "X - Compartido por Marisol - Hace 24d",
-          "source": {
-            "label": "X (via Slack)",
-            "url": "https://x.com/porquetendencia/status/2110921205909962994"
-          }
-        },
-        {
-          "state": "rising",
-          "title": "vender algo aprovechando la retención del usuario por el chisme",
-          "desc": "Marisol compartio: vender algo aprovechando la retención del usuario por el chisme",
-          "tags": "Instagram - Compartido por Marisol - Hace 25d",
-          "source": {
-            "label": "Instagram (via Slack)",
-            "url": "https://www.instagram.com/reel/Dbbhx9rAjJn/?cplk=MTJsbGJsbHhrOW5ucA=="
-          }
-        },
-        {
-          "state": "rising",
-          "title": "No sé qué pensar sobre esto jajajs",
-          "desc": "Marisol compartio: No sé qué pensar sobre esto jajajs",
-          "tags": "Instagram - Compartido por Marisol - Hace 25d",
-          "source": {
-            "label": "Instagram (via Slack)",
-            "url": "https://www.instagram.com/reel/DecucvtisX9/?vrfl=Y3h3NGt6b3F4M3Q="
           }
         }
       ]
@@ -122,62 +143,62 @@
       "items": [
         {
           "platform": "Social",
-          "title": "The AI-or-Not Debate Is Advertising’s Most Pointless Argument",
-          "desc": "Almost nothing you watch or read is AI-free any more.",
+          "title": "Harlem Globetrotters Team With Sprite in Rivalry Tour Sponsorship",
+          "desc": "Clothing brand Starter also joins, outfitting two new rival teams.",
           "when": "Hoy",
           "source": {
             "label": "Adweek Social",
-            "url": "https://www.adweek.com/brand-marketing/the-ai-or-not-debate-is-advertisings-most-pointless-argument/"
+            "url": "https://www.adweek.com/brand-marketing/harlem-globetrotters-team-with-sprite-in-rivalry-tour-sponsorship/"
           }
         },
         {
           "platform": "Social",
-          "title": "OpenAI’s Monetization Chief to Ad Partners: User Trust Means Some Things ‘We Just Can’t’ Do",
-          "desc": "OpenAI’s monetization chief says the company’s privacy rules mean ad partners won’t always get what they want, and he wouldn’t own the reported $100 billion ad revenue target.",
+          "title": "Today Plaza Becomes a Key Integration Point for Audiences and Brands",
+          "desc": "Today is one of the few media environments where brands move seamlessly from awareness to engagement to real-world action.",
           "when": "Hoy",
           "source": {
             "label": "Adweek Social",
-            "url": "https://www.adweek.com/media/openais-monetization-chief-to-ad-partners-user-trust-means-some-things-we-just-cant-do/"
+            "url": "https://www.adweek.com/brand-marketing/today-plaza-becomes-a-key-integration-point-for-audiences-and-brands/"
           }
         },
         {
           "platform": "Social",
-          "title": "Monday, Nov. 2 Daily Cable News Ratings: Rachel Maddow takes Total Viewers and Demo",
-          "desc": "MS NOW and CNN finish ahead of Fox News at 7 p.m. ET in the demo",
+          "title": "1 in 5 Marketers Is Looking to Quit—Double the Average in Other Fields",
+          "desc": "New survey data from Kickresume shows burnout among marketers is higher than other white-collar professionals",
           "when": "Hoy",
           "source": {
             "label": "Adweek Social",
-            "url": "https://www.adweek.com/tvnewser/monday-nov-2-2026-daily-cable-news-ratings/"
+            "url": "https://www.adweek.com/brand-marketing/1-in-5-marketers-is-looking-to-quitdouble-the-average-in-other-fields/"
           }
         },
         {
           "platform": "Social",
-          "title": "ADWEEK Agencies Advantage: As Reviews Give Way to Handshakes, Clients Will Decide The Fate of the Pitch",
-          "desc": "As agencies argue about the value of the pitch, clients ultimately hold the keys to overhaul the agency selection process",
+          "title": "Holiday Ads Arrive Earlier, With Retailers Getting a Head Start",
+          "desc": "Nielsen saw an early surge in holiday advertising, but has it driven consumer demand?",
           "when": "Hoy",
           "source": {
             "label": "Adweek Social",
-            "url": "https://www.adweek.com/agencies/adweek-agencies-advantage-as-reviews-give-way-to-handshakes-clients-will-decide-the-fate-of-the-pitch/"
+            "url": "https://www.adweek.com/convergent-tv/holiday-ads-arrive-earlier-with-retailers-getting-a-head-start/"
           }
         },
         {
           "platform": "Social",
-          "title": "Oct. 31- Nov. 1 Daily Cable News Ratings: Real Time Wins Saturday",
-          "desc": "Fox News finished in first place on Sunday",
+          "title": "A Bravo Star Decks the Bathroom Halls in Goodwipes&#8217; First Holiday Ad",
+          "desc": "The Real Housewives of Salt Lake City star Bronwyn Newport urges people to swap 'boring' toilet paper for the brand's limited Merry Mint wipes",
           "when": "Hoy",
           "source": {
             "label": "Adweek Social",
-            "url": "https://www.adweek.com/tvnewser/oct-31-nov-1-2026-daily-cable-news-ratings/"
+            "url": "https://www.adweek.com/brand-marketing/a-bravo-star-decks-the-bathroom-halls-in-goodwipes-first-holiday-ad/"
           }
         },
         {
           "platform": "Social",
-          "title": "Your Brand Is Your Most Powerful Differentiator",
-          "desc": "NAPIER’s founder on why independent shops can no longer afford to neglect their own brands",
+          "title": "Arnold Schwarzenegger Finally Lands the Role of Santa in Amazon&#8217;s Holiday Ad",
+          "desc": "The spot is the ecommerce giant's second seasonal campaign.",
           "when": "Hoy",
           "source": {
             "label": "Adweek Social",
-            "url": "https://www.adweek.com/brand-marketing/your-brand-is-your-most-powerful-differentiator/"
+            "url": "https://www.adweek.com/commerce/arnold-schwarzenegger-finally-lands-the-role-of-santa-in-amazons-holiday-ad/"
           }
         }
       ]
