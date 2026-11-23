@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-16T19:28:15.799777+00:00",
+  "updatedAt": "2026-11-23T21:08:10.807758+00:00",
   "panels": {
     "ebullicion": {
       "title": "En ebullicion esta semana",
@@ -7,52 +7,52 @@
       "items": [
         {
           "state": "hot",
-          "title": "estreno del GTA 6 el 19 de nov",
-          "desc": "Marisol compartio: estreno del GTA 6 el 19 de nov",
-          "tags": "Instagram - Compartido por Marisol - Hoy",
+          "title": "Link compartido por Vani",
+          "desc": "Compartido por Vani sin comentario adicional.",
+          "tags": "Instagram - Compartido por Vani - Hace 4d",
           "source": {
             "label": "Instagram (via Slack)",
-            "url": "https://www.instagram.com/p/Dfz8zvTFVm5/?cplk=NXlseGFxaDBuY3l5"
+            "url": "https://www.instagram.com/p/Df6AeBhlMMo/?utm_source=ig_web_copy_link&amp;evlk=NTc4MTIwNjQ2YQ=="
           }
         },
         {
           "state": "hot",
-          "title": "caída de outlook jajd",
-          "desc": "Marisol compartio: caída de outlook jajd",
-          "tags": "Instagram - Compartido por Marisol - Hace 3d",
+          "title": "A Robert Pattinson le gusta robarle los papeles a la gente joven -",
+          "desc": "Vani compartio: A Robert Pattinson le gusta robarle los papeles a la gente joven -",
+          "tags": "Instagram - Compartido por Vani - Hace 4d",
           "source": {
             "label": "Instagram (via Slack)",
-            "url": "https://www.instagram.com/reel/Dfr-mf0RICP/?psln=cTd0MWU3am0wYWZs"
+            "url": "https://www.instagram.com/p/Df5BBJ5ybn4/?utm_source=ig_web_copy_link&amp;jplx=NTc4MTIwNjQ2YQ=="
           }
         },
         {
           "state": "hot",
-          "title": "para cafe martinezz",
-          "desc": "Melina compartio: para cafe martinezz",
-          "tags": "Instagram - Compartido por Melina - Hace 3d",
+          "title": "otro bbva",
+          "desc": "Toto compartio: otro bbva",
+          "tags": "Instagram - Compartido por Toto - Hace 5d",
           "source": {
             "label": "Instagram (via Slack)",
-            "url": "https://www.instagram.com/reels/DdYaiTmSuiw/"
+            "url": "https://www.instagram.com/p/Df24oOghtyw/?gwpx=MTNqNThhMjR0azh5cw=="
           }
         },
         {
           "state": "hot",
-          "title": "está todo hecho con IA “humor literal” muuy mexicano jajjas",
-          "desc": "Marisol compartio: está todo hecho con IA “humor literal” muuy mexicano jajjas",
-          "tags": "Instagram - Compartido por Marisol - Hace 6d",
+          "title": "Plusbelle (@Plusbellear) on X",
+          "desc": "Vani compartio: Lo mismo pero con Plusbell",
+          "tags": "X - Compartido por Vani - Hace 5d",
           "source": {
-            "label": "Instagram (via Slack)",
-            "url": "https://www.instagram.com/reel/DfVBdoNOCH2/?utm_source=ig_web_copy_link&amp;cplk=NTc4MTIwNjQ2YQ=="
+            "label": "X (via Slack)",
+            "url": "https://x.com/Plusbellear/status/2123033243876540507?a=KlUKUUfJxj8zXx_IyWU&amp;s=20"
           }
         },
         {
           "state": "hot",
-          "title": "Link compartido por Toto",
-          "desc": "Compartido por Toto sin comentario adicional.",
-          "tags": "Instagram - Compartido por Toto - Hace 6d",
+          "title": "Grido Helado (@GridoHelados) on X",
+          "desc": "Vani compartio: Trend 13 por el GTA -",
+          "tags": "X - Compartido por Vani - Hace 5d",
           "source": {
-            "label": "Instagram (via Slack)",
-            "url": "https://www.instagram.com/reel/DeW8JoZB9pJ/?srtk=MTQyc2ViZW85ZGhxbQ=="
+            "label": "X (via Slack)",
+            "url": "https://x.com/gridohelados/status/2122790075079799211?a=tlc1JATIo2h4c_rB-rQ&amp;s=46"
           }
         }
       ]
@@ -63,62 +63,62 @@
       "items": [
         {
           "state": "rising",
+          "title": "estreno del GTA 6 el 19 de nov",
+          "desc": "Marisol compartio: estreno del GTA 6 el 19 de nov",
+          "tags": "Instagram - Compartido por Marisol - Hace 7d",
+          "source": {
+            "label": "Instagram (via Slack)",
+            "url": "https://www.instagram.com/p/Dfz8zvTFVm5/?cplk=NXlseGFxaDBuY3l5"
+          }
+        },
+        {
+          "state": "rising",
+          "title": "caída de outlook jajd",
+          "desc": "Marisol compartio: caída de outlook jajd",
+          "tags": "Instagram - Compartido por Marisol - Hace 10d",
+          "source": {
+            "label": "Instagram (via Slack)",
+            "url": "https://www.instagram.com/reel/Dfr-mf0RICP/?psln=cTd0MWU3am0wYWZs"
+          }
+        },
+        {
+          "state": "rising",
+          "title": "para cafe martinezz",
+          "desc": "Melina compartio: para cafe martinezz",
+          "tags": "Instagram - Compartido por Melina - Hace 10d",
+          "source": {
+            "label": "Instagram (via Slack)",
+            "url": "https://www.instagram.com/reels/DdYaiTmSuiw/"
+          }
+        },
+        {
+          "state": "rising",
+          "title": "está todo hecho con IA “humor literal” muuy mexicano jajjas",
+          "desc": "Marisol compartio: está todo hecho con IA “humor literal” muuy mexicano jajjas",
+          "tags": "Instagram - Compartido por Marisol - Hace 13d",
+          "source": {
+            "label": "Instagram (via Slack)",
+            "url": "https://www.instagram.com/reel/DfVBdoNOCH2/?utm_source=ig_web_copy_link&amp;cplk=NTc4MTIwNjQ2YQ=="
+          }
+        },
+        {
+          "state": "rising",
+          "title": "Link compartido por Toto",
+          "desc": "Compartido por Toto sin comentario adicional.",
+          "tags": "Instagram - Compartido por Toto - Hace 13d",
+          "source": {
+            "label": "Instagram (via Slack)",
+            "url": "https://www.instagram.com/reel/DeW8JoZB9pJ/?srtk=MTQyc2ViZW85ZGhxbQ=="
+          }
+        },
+        {
+          "state": "rising",
           "title": "para que café martínez contesteee",
           "desc": "Melina compartio: para que café martínez contesteee",
-          "tags": "TikTok - Compartido por Melina - Hace 21d",
+          "tags": "TikTok - Compartido por Melina - Hace 28d",
           "source": {
             "label": "TikTok (via Slack)",
             "url": "https://vt.tiktok.com/ZSg42rCVK/"
-          }
-        },
-        {
-          "state": "rising",
-          "title": "me encontré esta dinámica más de una vez ya, me causa mucha gracia",
-          "desc": "Verito compartio: me encontré esta dinámica más de una vez ya, me causa mucha gracia",
-          "tags": "Instagram - Compartido por Verito - Hace 23d",
-          "source": {
-            "label": "Instagram (via Slack)",
-            "url": "https://www.instagram.com/reel/DdpHFvBoagW/?cplk=bjd0N2dmYzQ1Zjlt"
-          }
-        },
-        {
-          "state": "rising",
-          "title": "juegooo",
-          "desc": "Pili Gomez compartio: juegooo",
-          "tags": "Instagram - Compartido por Pili Gomez - Hace 23d",
-          "source": {
-            "label": "Instagram (via Slack)",
-            "url": "https://www.instagram.com/p/Dez_DW-tRLC/"
-          }
-        },
-        {
-          "state": "rising",
-          "title": "Para Café Martinez / Dufi también",
-          "desc": "Mary compartio: Para Café Martinez / Dufi también",
-          "tags": "Web - Compartido por Mary - Hace 27d",
-          "source": {
-            "label": "Web (via Slack)",
-            "url": "https://ar.pinterest.com/pin/1044975919822818688/"
-          }
-        },
-        {
-          "state": "rising",
-          "title": "Para Café Martinez / Dufi también",
-          "desc": "Mary compartio: Para Café Martinez / Dufi también",
-          "tags": "Web - Compartido por Mary - Hace 27d",
-          "source": {
-            "label": "Web (via Slack)",
-            "url": "https://ar.pinterest.com/pin/1036602039304449332/"
-          }
-        },
-        {
-          "state": "rising",
-          "title": "estoy viendo mucho este trend -",
-          "desc": "Mica compartio: estoy viendo mucho este trend -",
-          "tags": "TikTok - Compartido por Mica - Hace 27d",
-          "source": {
-            "label": "TikTok (via Slack)",
-            "url": "https://vt.tiktok.com/ZSgksHFQB/"
           }
         }
       ]
@@ -143,62 +143,102 @@
       "items": [
         {
           "platform": "Social",
-          "title": "Harlem Globetrotters Team With Sprite in Rivalry Tour Sponsorship",
-          "desc": "Clothing brand Starter also joins, outfitting two new rival teams.",
+          "title": "Coworking with Sophie Ozoux",
+          "desc": "She’s co-founder, Kin.",
           "when": "Hoy",
           "source": {
-            "label": "Adweek Social",
-            "url": "https://www.adweek.com/brand-marketing/harlem-globetrotters-team-with-sprite-in-rivalry-tour-sponsorship/"
+            "label": "Marketing Brew",
+            "url": "https://www.marketingbrew.com/stories/coworking-with-sophie-ozoux?utm_source=&utm_medium=syndication&utm_campaign=feed"
           }
         },
         {
           "platform": "Social",
-          "title": "Today Plaza Becomes a Key Integration Point for Audiences and Brands",
-          "desc": "Today is one of the few media environments where brands move seamlessly from awareness to engagement to real-world action.",
+          "title": "How Joya Studio brought the scents of A24's ‘Backrooms’ into consumers’ own rooms",
+          "desc": "The fragrance house worked with A24 to interpret liminal spaces from “Backrooms” for home theaters with the goal of building personal connections with audiences.",
           "when": "Hoy",
           "source": {
-            "label": "Adweek Social",
-            "url": "https://www.adweek.com/brand-marketing/today-plaza-becomes-a-key-integration-point-for-audiences-and-brands/"
+            "label": "Marketing Brew",
+            "url": "https://www.marketingbrew.com/stories/a24-backrooms-joya-studio-scent-score?utm_source=&utm_medium=syndication&utm_campaign=feed"
           }
         },
         {
           "platform": "Social",
-          "title": "1 in 5 Marketers Is Looking to Quit—Double the Average in Other Fields",
-          "desc": "New survey data from Kickresume shows burnout among marketers is higher than other white-collar professionals",
-          "when": "Hoy",
+          "title": "At this year’s NWSL championship, sponsors are putting athletes first",
+          "desc": "Brands including Google, CarMax, and e.l.f. are leaning into player and fan relationships to make their mark at NWSL Championship Weekend.",
+          "when": "Hace 3d",
           "source": {
-            "label": "Adweek Social",
-            "url": "https://www.adweek.com/brand-marketing/1-in-5-marketers-is-looking-to-quitdouble-the-average-in-other-fields/"
+            "label": "Marketing Brew",
+            "url": "https://www.marketingbrew.com/stories/nwsl-championship-sponsors-athletes?utm_source=&utm_medium=syndication&utm_campaign=feed"
           }
         },
         {
           "platform": "Social",
-          "title": "Holiday Ads Arrive Earlier, With Retailers Getting a Head Start",
-          "desc": "Nielsen saw an early surge in holiday advertising, but has it driven consumer demand?",
-          "when": "Hoy",
+          "title": "Verizon renews LaLiga sponsorship amid World Cup years",
+          "desc": "It’s the second consecutive renewal for the brand and the Spanish soccer league, which have been partnered since 2019.",
+          "when": "Hace 3d",
           "source": {
-            "label": "Adweek Social",
-            "url": "https://www.adweek.com/convergent-tv/holiday-ads-arrive-earlier-with-retailers-getting-a-head-start/"
+            "label": "Marketing Brew",
+            "url": "https://www.marketingbrew.com/stories/verizon-laliga-sponsorship?utm_source=&utm_medium=syndication&utm_campaign=feed"
           }
         },
         {
           "platform": "Social",
-          "title": "A Bravo Star Decks the Bathroom Halls in Goodwipes&#8217; First Holiday Ad",
-          "desc": "The Real Housewives of Salt Lake City star Bronwyn Newport urges people to swap 'boring' toilet paper for the brand's limited Merry Mint wipes",
-          "when": "Hoy",
+          "title": "To build loyalty and awareness, some brands are turning to delight",
+          "desc": "EV maker Rivian sought to drive brand awareness with its splashy software-enabled Halloween experience.",
+          "when": "Hace 3d",
           "source": {
-            "label": "Adweek Social",
-            "url": "https://www.adweek.com/brand-marketing/a-bravo-star-decks-the-bathroom-halls-in-goodwipes-first-holiday-ad/"
+            "label": "Marketing Brew",
+            "url": "https://www.marketingbrew.com/stories/rivian-slack-matic-delightful-software?utm_source=&utm_medium=syndication&utm_campaign=feed"
           }
         },
         {
           "platform": "Social",
-          "title": "Arnold Schwarzenegger Finally Lands the Role of Santa in Amazon&#8217;s Holiday Ad",
-          "desc": "The spot is the ecommerce giant's second seasonal campaign.",
+          "title": "Amid a major renovation project, Burger King is using its flaws as marketing",
+          "desc": "The goal of a new campaign is to emphasize accountability and that customers’ concerns are being met, Joel Yashinsky, CMO of Burger King US and Canada, told us.",
+          "when": "Hace 4d",
+          "source": {
+            "label": "Marketing Brew",
+            "url": "https://www.marketingbrew.com/stories/burger-king-consumer-complaints-ad-campaign-renovations?utm_source=&utm_medium=syndication&utm_campaign=feed"
+          }
+        },
+        {
+          "platform": "Social",
+          "title": "The Art of Using AI as ‘Power Steering,’ Not Autopilot ft. Kathy Collins",
+          "desc": "What changes when you start owning the numbers.",
           "when": "Hoy",
           "source": {
             "label": "Adweek Social",
-            "url": "https://www.adweek.com/commerce/arnold-schwarzenegger-finally-lands-the-role-of-santa-in-amazons-holiday-ad/"
+            "url": "https://www.adweek.com/brand-marketing/the-art-of-using-ai-as-power-steering-not-autopilot-ft-kathy-collins/"
+          }
+        },
+        {
+          "platform": "Social",
+          "title": "Pet Brands Find New Ways to Invite the Family Dog to Thanksgiving Dinner",
+          "desc": "Elevated to child status, dogs are getting a seat at the holiday table.",
+          "when": "Hoy",
+          "source": {
+            "label": "Adweek Social",
+            "url": "https://www.adweek.com/brand-marketing/pet-brands-find-new-ways-to-invite-the-family-dog-to-thanksgiving-dinner/"
+          }
+        },
+        {
+          "platform": "Social",
+          "title": "Wednesday, Nov. 18 Daily Cable News Ratings: Fox News Owns the Evening",
+          "desc": "The 6 p.m. ET timeslot was heavily contested by MS NOW and CNN in the demo.",
+          "when": "Hoy",
+          "source": {
+            "label": "Adweek Social",
+            "url": "https://www.adweek.com/tvnewser/wednesday-nov-18-daily-cable-news-ratings-fox-news-owns-the-evening/"
+          }
+        },
+        {
+          "platform": "Social",
+          "title": "Modelo Becomes First Official Beer of the NCAA",
+          "desc": "March Madness will be the focus but over 90 championships will be covered.",
+          "when": "Hoy",
+          "source": {
+            "label": "Adweek Social",
+            "url": "https://www.adweek.com/convergent-tv/modelo-becomes-first-official-beer-of-the-ncaa/"
           }
         }
       ]
