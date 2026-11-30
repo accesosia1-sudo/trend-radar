@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T21:08:10.807758+00:00",
+  "updatedAt": "2026-11-30T22:17:26.332330+00:00",
   "panels": {
     "ebullicion": {
       "title": "En ebullicion esta semana",
@@ -7,52 +7,12 @@
       "items": [
         {
           "state": "hot",
-          "title": "Link compartido por Vani",
-          "desc": "Compartido por Vani sin comentario adicional.",
-          "tags": "Instagram - Compartido por Vani - Hace 4d",
+          "title": "Salió el trailer de Avengers: Doomsday cuando se estrene la peli seguro va a generar conversación",
+          "desc": "Marisol compartio: Salió el trailer de Avengers: Doomsday cuando se estrene la peli seguro va a generar conversación",
+          "tags": "Instagram - Compartido por Marisol - Hace 6d",
           "source": {
             "label": "Instagram (via Slack)",
-            "url": "https://www.instagram.com/p/Df6AeBhlMMo/?utm_source=ig_web_copy_link&amp;evlk=NTc4MTIwNjQ2YQ=="
-          }
-        },
-        {
-          "state": "hot",
-          "title": "A Robert Pattinson le gusta robarle los papeles a la gente joven -",
-          "desc": "Vani compartio: A Robert Pattinson le gusta robarle los papeles a la gente joven -",
-          "tags": "Instagram - Compartido por Vani - Hace 4d",
-          "source": {
-            "label": "Instagram (via Slack)",
-            "url": "https://www.instagram.com/p/Df5BBJ5ybn4/?utm_source=ig_web_copy_link&amp;jplx=NTc4MTIwNjQ2YQ=="
-          }
-        },
-        {
-          "state": "hot",
-          "title": "otro bbva",
-          "desc": "Toto compartio: otro bbva",
-          "tags": "Instagram - Compartido por Toto - Hace 5d",
-          "source": {
-            "label": "Instagram (via Slack)",
-            "url": "https://www.instagram.com/p/Df24oOghtyw/?gwpx=MTNqNThhMjR0azh5cw=="
-          }
-        },
-        {
-          "state": "hot",
-          "title": "Plusbelle (@Plusbellear) on X",
-          "desc": "Vani compartio: Lo mismo pero con Plusbell",
-          "tags": "X - Compartido por Vani - Hace 5d",
-          "source": {
-            "label": "X (via Slack)",
-            "url": "https://x.com/Plusbellear/status/2123033243876540507?a=KlUKUUfJxj8zXx_IyWU&amp;s=20"
-          }
-        },
-        {
-          "state": "hot",
-          "title": "Grido Helado (@GridoHelados) on X",
-          "desc": "Vani compartio: Trend 13 por el GTA -",
-          "tags": "X - Compartido por Vani - Hace 5d",
-          "source": {
-            "label": "X (via Slack)",
-            "url": "https://x.com/gridohelados/status/2122790075079799211?a=tlc1JATIo2h4c_rB-rQ&amp;s=46"
+            "url": "https://www.instagram.com/reel/DgGHlNYpOX_/"
           }
         }
       ]
@@ -63,9 +23,59 @@
       "items": [
         {
           "state": "rising",
+          "title": "Link compartido por Vani",
+          "desc": "Compartido por Vani sin comentario adicional.",
+          "tags": "Instagram - Compartido por Vani - Hace 11d",
+          "source": {
+            "label": "Instagram (via Slack)",
+            "url": "https://www.instagram.com/p/Df6AeBhlMMo/?utm_source=ig_web_copy_link&amp;evlk=NTc4MTIwNjQ2YQ=="
+          }
+        },
+        {
+          "state": "rising",
+          "title": "A Robert Pattinson le gusta robarle los papeles a la gente joven -",
+          "desc": "Vani compartio: A Robert Pattinson le gusta robarle los papeles a la gente joven -",
+          "tags": "Instagram - Compartido por Vani - Hace 11d",
+          "source": {
+            "label": "Instagram (via Slack)",
+            "url": "https://www.instagram.com/p/Df5BBJ5ybn4/?utm_source=ig_web_copy_link&amp;jplx=NTc4MTIwNjQ2YQ=="
+          }
+        },
+        {
+          "state": "rising",
+          "title": "otro bbva",
+          "desc": "Toto compartio: otro bbva",
+          "tags": "Instagram - Compartido por Toto - Hace 12d",
+          "source": {
+            "label": "Instagram (via Slack)",
+            "url": "https://www.instagram.com/p/Df24oOghtyw/?gwpx=MTNqNThhMjR0azh5cw=="
+          }
+        },
+        {
+          "state": "rising",
+          "title": "Plusbelle (@Plusbellear) on X",
+          "desc": "Vani compartio: Lo mismo pero con Plusbell",
+          "tags": "X - Compartido por Vani - Hace 12d",
+          "source": {
+            "label": "X (via Slack)",
+            "url": "https://x.com/Plusbellear/status/2123033243876540507?a=KlUKUUfJxj8zXx_IyWU&amp;s=20"
+          }
+        },
+        {
+          "state": "rising",
+          "title": "Grido Helado (@GridoHelados) on X",
+          "desc": "Vani compartio: Trend 13 por el GTA -",
+          "tags": "X - Compartido por Vani - Hace 12d",
+          "source": {
+            "label": "X (via Slack)",
+            "url": "https://x.com/gridohelados/status/2122790075079799211?a=tlc1JATIo2h4c_rB-rQ&amp;s=46"
+          }
+        },
+        {
+          "state": "rising",
           "title": "estreno del GTA 6 el 19 de nov",
           "desc": "Marisol compartio: estreno del GTA 6 el 19 de nov",
-          "tags": "Instagram - Compartido por Marisol - Hace 7d",
+          "tags": "Instagram - Compartido por Marisol - Hace 14d",
           "source": {
             "label": "Instagram (via Slack)",
             "url": "https://www.instagram.com/p/Dfz8zvTFVm5/?cplk=NXlseGFxaDBuY3l5"
@@ -75,7 +85,7 @@
           "state": "rising",
           "title": "caída de outlook jajd",
           "desc": "Marisol compartio: caída de outlook jajd",
-          "tags": "Instagram - Compartido por Marisol - Hace 10d",
+          "tags": "Instagram - Compartido por Marisol - Hace 17d",
           "source": {
             "label": "Instagram (via Slack)",
             "url": "https://www.instagram.com/reel/Dfr-mf0RICP/?psln=cTd0MWU3am0wYWZs"
@@ -85,7 +95,7 @@
           "state": "rising",
           "title": "para cafe martinezz",
           "desc": "Melina compartio: para cafe martinezz",
-          "tags": "Instagram - Compartido por Melina - Hace 10d",
+          "tags": "Instagram - Compartido por Melina - Hace 17d",
           "source": {
             "label": "Instagram (via Slack)",
             "url": "https://www.instagram.com/reels/DdYaiTmSuiw/"
@@ -95,7 +105,7 @@
           "state": "rising",
           "title": "está todo hecho con IA “humor literal” muuy mexicano jajjas",
           "desc": "Marisol compartio: está todo hecho con IA “humor literal” muuy mexicano jajjas",
-          "tags": "Instagram - Compartido por Marisol - Hace 13d",
+          "tags": "Instagram - Compartido por Marisol - Hace 20d",
           "source": {
             "label": "Instagram (via Slack)",
             "url": "https://www.instagram.com/reel/DfVBdoNOCH2/?utm_source=ig_web_copy_link&amp;cplk=NTc4MTIwNjQ2YQ=="
@@ -105,20 +115,10 @@
           "state": "rising",
           "title": "Link compartido por Toto",
           "desc": "Compartido por Toto sin comentario adicional.",
-          "tags": "Instagram - Compartido por Toto - Hace 13d",
+          "tags": "Instagram - Compartido por Toto - Hace 20d",
           "source": {
             "label": "Instagram (via Slack)",
             "url": "https://www.instagram.com/reel/DeW8JoZB9pJ/?srtk=MTQyc2ViZW85ZGhxbQ=="
-          }
-        },
-        {
-          "state": "rising",
-          "title": "para que café martínez contesteee",
-          "desc": "Melina compartio: para que café martínez contesteee",
-          "tags": "TikTok - Compartido por Melina - Hace 28d",
-          "source": {
-            "label": "TikTok (via Slack)",
-            "url": "https://vt.tiktok.com/ZSg42rCVK/"
           }
         }
       ]
@@ -143,102 +143,102 @@
       "items": [
         {
           "platform": "Social",
-          "title": "Coworking with Sophie Ozoux",
-          "desc": "She’s co-founder, Kin.",
+          "title": "Coworking with Brennan White",
+          "desc": "He’s co-founder and chief innovation officer of 71 West.",
           "when": "Hoy",
           "source": {
             "label": "Marketing Brew",
-            "url": "https://www.marketingbrew.com/stories/coworking-with-sophie-ozoux?utm_source=&utm_medium=syndication&utm_campaign=feed"
+            "url": "https://www.marketingbrew.com/stories/coworking-with-brennan-white?utm_source=&utm_medium=syndication&utm_campaign=feed"
           }
         },
         {
           "platform": "Social",
-          "title": "How Joya Studio brought the scents of A24's ‘Backrooms’ into consumers’ own rooms",
-          "desc": "The fragrance house worked with A24 to interpret liminal spaces from “Backrooms” for home theaters with the goal of building personal connections with audiences.",
-          "when": "Hoy",
+          "title": "For some brands, humor plus niche targeting is a winning formula",
+          "desc": "Marketers from Columbia Sportswear and goodwipes said strategically deployed punchlines can break through the noise and drive connections with smaller communities.",
+          "when": "Hace 5d",
           "source": {
             "label": "Marketing Brew",
-            "url": "https://www.marketingbrew.com/stories/a24-backrooms-joya-studio-scent-score?utm_source=&utm_medium=syndication&utm_campaign=feed"
+            "url": "https://www.marketingbrew.com/stories/humor-niche-targeting-marketing-columbia-goodwipes?utm_source=&utm_medium=syndication&utm_campaign=feed"
           }
         },
         {
           "platform": "Social",
-          "title": "At this year’s NWSL championship, sponsors are putting athletes first",
-          "desc": "Brands including Google, CarMax, and e.l.f. are leaning into player and fan relationships to make their mark at NWSL Championship Weekend.",
-          "when": "Hace 3d",
+          "title": "Tech ad spend continues to grow, but AI industry worries could usher in a slowdown: report",
+          "desc": "AI, software, and telco spend helped power double-digit increases from Q1 through Q3, according to the ad intelligence company Guideline.",
+          "when": "Hace 5d",
           "source": {
             "label": "Marketing Brew",
-            "url": "https://www.marketingbrew.com/stories/nwsl-championship-sponsors-athletes?utm_source=&utm_medium=syndication&utm_campaign=feed"
+            "url": "https://www.marketingbrew.com/stories/tech-ad-spend-growth-ai-industry-slowdown?utm_source=&utm_medium=syndication&utm_campaign=feed"
           }
         },
         {
           "platform": "Social",
-          "title": "Verizon renews LaLiga sponsorship amid World Cup years",
-          "desc": "It’s the second consecutive renewal for the brand and the Spanish soccer league, which have been partnered since 2019.",
-          "when": "Hace 3d",
+          "title": "Kraft Heinz isn’t afraid to get cheesy with its NFL sponsorship",
+          "desc": "The company, halfway through year one of a five-year deal with the league, has already seen signs that its quirky activations are driving results.",
+          "when": "Hace 5d",
           "source": {
             "label": "Marketing Brew",
-            "url": "https://www.marketingbrew.com/stories/verizon-laliga-sponsorship?utm_source=&utm_medium=syndication&utm_campaign=feed"
+            "url": "https://www.marketingbrew.com/stories/nfl-sponsorship-kraft-heinz-velveeta-cheese-pylons?utm_source=&utm_medium=syndication&utm_campaign=feed"
           }
         },
         {
           "platform": "Social",
-          "title": "To build loyalty and awareness, some brands are turning to delight",
-          "desc": "EV maker Rivian sought to drive brand awareness with its splashy software-enabled Halloween experience.",
-          "when": "Hace 3d",
+          "title": "How Hundy landed on the ‘Hexed’ red carpet",
+          "desc": "Ahead of its launch into retailers nationwide, the frozen fruit-pop brand made a big brand awareness play at the premiere of the Disney animated film.",
+          "when": "Hace 5d",
           "source": {
             "label": "Marketing Brew",
-            "url": "https://www.marketingbrew.com/stories/rivian-slack-matic-delightful-software?utm_source=&utm_medium=syndication&utm_campaign=feed"
+            "url": "https://www.marketingbrew.com/stories/hundy-disney-hexed-red-carpet-brand-strategy?utm_source=&utm_medium=syndication&utm_campaign=feed"
           }
         },
         {
           "platform": "Social",
-          "title": "Amid a major renovation project, Burger King is using its flaws as marketing",
-          "desc": "The goal of a new campaign is to emphasize accountability and that customers’ concerns are being met, Joel Yashinsky, CMO of Burger King US and Canada, told us.",
-          "when": "Hace 4d",
+          "title": "Consumer trust around Black Friday deals is down. Some marketers are trying a different approach",
+          "desc": "Without the urgency of a tight sales window, holiday shoppers aren’t sure when to buy—and few of them trust that the deals are actually good, but marketers agree that opting out isn’t an option.",
+          "when": "Hace 6d",
           "source": {
             "label": "Marketing Brew",
-            "url": "https://www.marketingbrew.com/stories/burger-king-consumer-complaints-ad-campaign-renovations?utm_source=&utm_medium=syndication&utm_campaign=feed"
+            "url": "https://www.marketingbrew.com/stories/black-friday-deals-consumer-trust-brand-strategy?utm_source=&utm_medium=syndication&utm_campaign=feed"
           }
         },
         {
           "platform": "Social",
-          "title": "The Art of Using AI as ‘Power Steering,’ Not Autopilot ft. Kathy Collins",
-          "desc": "What changes when you start owning the numbers.",
-          "when": "Hoy",
-          "source": {
-            "label": "Adweek Social",
-            "url": "https://www.adweek.com/brand-marketing/the-art-of-using-ai-as-power-steering-not-autopilot-ft-kathy-collins/"
-          }
-        },
-        {
-          "platform": "Social",
-          "title": "Pet Brands Find New Ways to Invite the Family Dog to Thanksgiving Dinner",
-          "desc": "Elevated to child status, dogs are getting a seat at the holiday table.",
+          "title": "When Your Best Marketer Isn&#8217;t Right for Your Biggest Brand",
+          "desc": "Talent committees promote the marketers who grew small brands fast — but a $2 billion brand runs on margins and distribution more than passion.",
           "when": "Hoy",
           "source": {
             "label": "Adweek Social",
-            "url": "https://www.adweek.com/brand-marketing/pet-brands-find-new-ways-to-invite-the-family-dog-to-thanksgiving-dinner/"
+            "url": "https://www.adweek.com/brand-marketing/when-your-best-marketer-isnt-right-for-your-biggest-brand/"
           }
         },
         {
           "platform": "Social",
-          "title": "Wednesday, Nov. 18 Daily Cable News Ratings: Fox News Owns the Evening",
-          "desc": "The 6 p.m. ET timeslot was heavily contested by MS NOW and CNN in the demo.",
+          "title": "US Shoppers Spent $13 Billion on Black Friday, Driven by Steep Deals and Essentials",
+          "desc": "Black Friday AI traffic drove 126% more revenue per visit compared to non-AI traffic, according to Adobe.",
           "when": "Hoy",
           "source": {
             "label": "Adweek Social",
-            "url": "https://www.adweek.com/tvnewser/wednesday-nov-18-daily-cable-news-ratings-fox-news-owns-the-evening/"
+            "url": "https://www.adweek.com/commerce/us-shoppers-spent-13-billion-on-black-friday-driven-by-steep-deals-and-essentials/"
           }
         },
         {
           "platform": "Social",
-          "title": "Modelo Becomes First Official Beer of the NCAA",
-          "desc": "March Madness will be the focus but over 90 championships will be covered.",
+          "title": "Week of Nov 16 Cable News Ratings: Second Week of Declines for All Three Networks",
+          "desc": "Fox News saw its total-day viewership fall below the million-viewer threshold.",
           "when": "Hoy",
           "source": {
             "label": "Adweek Social",
-            "url": "https://www.adweek.com/convergent-tv/modelo-becomes-first-official-beer-of-the-ncaa/"
+            "url": "https://www.adweek.com/tvnewser/week-of-nov-16-2026-cable-news-ratings/"
+          }
+        },
+        {
+          "platform": "Social",
+          "title": "Lightspeed Ventures Unveils Retrofuturist Rebrand to Court Gen Z Founders",
+          "desc": "The tactic aims to help the venture firm improve its brand awareness among younger demographics, marking a shift in its marketing strategy.",
+          "when": "Hoy",
+          "source": {
+            "label": "Adweek Social",
+            "url": "https://www.adweek.com/brand-marketing/lightspeed-ventures-retrofuturist-rebrand/"
           }
         }
       ]
