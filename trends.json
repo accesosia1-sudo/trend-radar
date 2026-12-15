@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:42:07.183681+00:00",
+  "updatedAt": "2026-12-15T06:27:33.298463+00:00",
   "panels": {
     "ebullicion": {
       "title": "En ebullicion esta semana",
@@ -7,42 +7,22 @@
       "items": [
         {
           "state": "hot",
-          "title": "Miren el wrapped que hizo el team posadas para los hoteles de mex / denle amoooor",
-          "desc": "Martu compartio: Miren el wrapped que hizo el team posadas para los hoteles de mex / denle amoooor",
-          "tags": "Instagram - Compartido por Martu - Hace 5d",
+          "title": "tendencia de carruseles! :0",
+          "desc": "Cande compartio: tendencia de carruseles! :0",
+          "tags": "Instagram - Compartido por Cande - Hoy",
           "source": {
             "label": "Instagram (via Slack)",
-            "url": "https://www.instagram.com/p/Dgc1LFTkacX/c/18061140035574102/?img_index=1"
+            "url": "https://www.instagram.com/p/Dg13QRPjivL/"
           }
         },
         {
           "state": "hot",
-          "title": "Miren el wrapped que hizo el team posadas para los hoteles de mex / denle amoooor",
-          "desc": "Martu compartio: Miren el wrapped que hizo el team posadas para los hoteles de mex / denle amoooor",
-          "tags": "Instagram - Compartido por Martu - Hace 5d",
+          "title": "refe de lugares nacionales para posadas, no se si lo hicieron alguna vez pero capaz sirve!",
+          "desc": "Cande compartio: refe de lugares nacionales para posadas, no se si lo hicieron alguna vez pero capaz sirve!",
+          "tags": "Instagram - Compartido por Cande - Hace 5d",
           "source": {
             "label": "Instagram (via Slack)",
-            "url": "https://www.instagram.com/p/Dgc3kZOBLhP/"
-          }
-        },
-        {
-          "state": "hot",
-          "title": "Ya salió el wrapped de Spotify",
-          "desc": "Marisol compartio: Ya salió el wrapped de Spotify",
-          "tags": "Instagram - Compartido por Marisol - Hace 5d",
-          "source": {
-            "label": "Instagram (via Slack)",
-            "url": "https://www.instagram.com/p/DgcwA0ikYnH/?img_index=3&amp;avpt=MWNlMWk3bHI1bDNwYw=="
-          }
-        },
-        {
-          "state": "hot",
-          "title": "Hoy Pantone anuncio el color del 2027",
-          "desc": "Cami compartio: Hoy Pantone anuncio el color del 2027",
-          "tags": "Instagram - Compartido por Cami - Hace 6d",
-          "source": {
-            "label": "Instagram (via Slack)",
-            "url": "https://www.instagram.com/reel/DgZ0fJmo0bL/?gwpx=eDRydGw5MmZ0Z2Rm"
+            "url": "https://www.instagram.com/p/Dgpw533l22W/?img_index=1"
           }
         }
       ]
@@ -53,9 +33,49 @@
       "items": [
         {
           "state": "rising",
+          "title": "Miren el wrapped que hizo el team posadas para los hoteles de mex / denle amoooor",
+          "desc": "Martu compartio: Miren el wrapped que hizo el team posadas para los hoteles de mex / denle amoooor",
+          "tags": "Instagram - Compartido por Martu - Hace 12d",
+          "source": {
+            "label": "Instagram (via Slack)",
+            "url": "https://www.instagram.com/p/Dgc1LFTkacX/c/18061140035574102/?img_index=1"
+          }
+        },
+        {
+          "state": "rising",
+          "title": "Miren el wrapped que hizo el team posadas para los hoteles de mex / denle amoooor",
+          "desc": "Martu compartio: Miren el wrapped que hizo el team posadas para los hoteles de mex / denle amoooor",
+          "tags": "Instagram - Compartido por Martu - Hace 12d",
+          "source": {
+            "label": "Instagram (via Slack)",
+            "url": "https://www.instagram.com/p/Dgc3kZOBLhP/"
+          }
+        },
+        {
+          "state": "rising",
+          "title": "Ya salió el wrapped de Spotify",
+          "desc": "Marisol compartio: Ya salió el wrapped de Spotify",
+          "tags": "Instagram - Compartido por Marisol - Hace 12d",
+          "source": {
+            "label": "Instagram (via Slack)",
+            "url": "https://www.instagram.com/p/DgcwA0ikYnH/?img_index=3&amp;avpt=MWNlMWk3bHI1bDNwYw=="
+          }
+        },
+        {
+          "state": "rising",
+          "title": "Hoy Pantone anuncio el color del 2027",
+          "desc": "Cami compartio: Hoy Pantone anuncio el color del 2027",
+          "tags": "Instagram - Compartido por Cami - Hace 13d",
+          "source": {
+            "label": "Instagram (via Slack)",
+            "url": "https://www.instagram.com/reel/DgZ0fJmo0bL/?gwpx=eDRydGw5MmZ0Z2Rm"
+          }
+        },
+        {
+          "state": "rising",
           "title": "Salió el trailer de Avengers: Doomsday cuando se estrene la peli seguro va a generar conversación",
           "desc": "Marisol compartio: Salió el trailer de Avengers: Doomsday cuando se estrene la peli seguro va a generar conversación",
-          "tags": "Instagram - Compartido por Marisol - Hace 13d",
+          "tags": "Instagram - Compartido por Marisol - Hace 20d",
           "source": {
             "label": "Instagram (via Slack)",
             "url": "https://www.instagram.com/reel/DgGHlNYpOX_/"
@@ -65,7 +85,7 @@
           "state": "rising",
           "title": "Link compartido por Vani",
           "desc": "Compartido por Vani sin comentario adicional.",
-          "tags": "Instagram - Compartido por Vani - Hace 18d",
+          "tags": "Instagram - Compartido por Vani - Hace 25d",
           "source": {
             "label": "Instagram (via Slack)",
             "url": "https://www.instagram.com/p/Df6AeBhlMMo/?utm_source=ig_web_copy_link&amp;evlk=NTc4MTIwNjQ2YQ=="
@@ -75,7 +95,7 @@
           "state": "rising",
           "title": "A Robert Pattinson le gusta robarle los papeles a la gente joven -",
           "desc": "Vani compartio: A Robert Pattinson le gusta robarle los papeles a la gente joven -",
-          "tags": "Instagram - Compartido por Vani - Hace 18d",
+          "tags": "Instagram - Compartido por Vani - Hace 25d",
           "source": {
             "label": "Instagram (via Slack)",
             "url": "https://www.instagram.com/p/Df5BBJ5ybn4/?utm_source=ig_web_copy_link&amp;jplx=NTc4MTIwNjQ2YQ=="
@@ -85,7 +105,7 @@
           "state": "rising",
           "title": "otro bbva",
           "desc": "Toto compartio: otro bbva",
-          "tags": "Instagram - Compartido por Toto - Hace 19d",
+          "tags": "Instagram - Compartido por Toto - Hace 26d",
           "source": {
             "label": "Instagram (via Slack)",
             "url": "https://www.instagram.com/p/Df24oOghtyw/?gwpx=MTNqNThhMjR0azh5cw=="
@@ -95,7 +115,7 @@
           "state": "rising",
           "title": "Plusbelle (@Plusbellear) on X",
           "desc": "Vani compartio: Lo mismo pero con Plusbell",
-          "tags": "X - Compartido por Vani - Hace 19d",
+          "tags": "X - Compartido por Vani - Hace 26d",
           "source": {
             "label": "X (via Slack)",
             "url": "https://x.com/Plusbellear/status/2123033243876540507?a=KlUKUUfJxj8zXx_IyWU&amp;s=20"
@@ -105,7 +125,7 @@
           "state": "rising",
           "title": "Grido Helado (@GridoHelados) on X",
           "desc": "Vani compartio: Trend 13 por el GTA -",
-          "tags": "X - Compartido por Vani - Hace 19d",
+          "tags": "X - Compartido por Vani - Hace 26d",
           "source": {
             "label": "X (via Slack)",
             "url": "https://x.com/gridohelados/status/2122790075079799211?a=tlc1JATIo2h4c_rB-rQ&amp;s=46"
@@ -115,50 +135,10 @@
           "state": "rising",
           "title": "estreno del GTA 6 el 19 de nov",
           "desc": "Marisol compartio: estreno del GTA 6 el 19 de nov",
-          "tags": "Instagram - Compartido por Marisol - Hace 21d",
+          "tags": "Instagram - Compartido por Marisol - Hace 28d",
           "source": {
             "label": "Instagram (via Slack)",
             "url": "https://www.instagram.com/p/Dfz8zvTFVm5/?cplk=NXlseGFxaDBuY3l5"
-          }
-        },
-        {
-          "state": "rising",
-          "title": "caída de outlook jajd",
-          "desc": "Marisol compartio: caída de outlook jajd",
-          "tags": "Instagram - Compartido por Marisol - Hace 24d",
-          "source": {
-            "label": "Instagram (via Slack)",
-            "url": "https://www.instagram.com/reel/Dfr-mf0RICP/?psln=cTd0MWU3am0wYWZs"
-          }
-        },
-        {
-          "state": "rising",
-          "title": "para cafe martinezz",
-          "desc": "Melina compartio: para cafe martinezz",
-          "tags": "Instagram - Compartido por Melina - Hace 24d",
-          "source": {
-            "label": "Instagram (via Slack)",
-            "url": "https://www.instagram.com/reels/DdYaiTmSuiw/"
-          }
-        },
-        {
-          "state": "rising",
-          "title": "está todo hecho con IA “humor literal” muuy mexicano jajjas",
-          "desc": "Marisol compartio: está todo hecho con IA “humor literal” muuy mexicano jajjas",
-          "tags": "Instagram - Compartido por Marisol - Hace 27d",
-          "source": {
-            "label": "Instagram (via Slack)",
-            "url": "https://www.instagram.com/reel/DfVBdoNOCH2/?utm_source=ig_web_copy_link&amp;cplk=NTc4MTIwNjQ2YQ=="
-          }
-        },
-        {
-          "state": "rising",
-          "title": "Link compartido por Toto",
-          "desc": "Compartido por Toto sin comentario adicional.",
-          "tags": "Instagram - Compartido por Toto - Hace 27d",
-          "source": {
-            "label": "Instagram (via Slack)",
-            "url": "https://www.instagram.com/reel/DeW8JoZB9pJ/?srtk=MTQyc2ViZW85ZGhxbQ=="
           }
         }
       ]
@@ -183,102 +163,102 @@
       "items": [
         {
           "platform": "Social",
-          "title": "Coworking with Cristina Tazza",
-          "desc": "She’s global chief strategy officer and managing director for North America, Design Bridge and Partners.",
+          "title": "From field to court: Why Modelo is doubling down on college basketball",
+          "desc": "It’s the first official beer of the NCAA, with category exclusivity spanning more than 90 championships, including March Madness.",
           "when": "Hoy",
           "source": {
             "label": "Marketing Brew",
-            "url": "https://www.marketingbrew.com/stories/coworking-with-cristina-tazza?utm_source=&utm_medium=syndication&utm_campaign=feed"
+            "url": "https://www.marketingbrew.com/stories/modelo-college-football-basketball-ncaa?utm_source=&utm_medium=syndication&utm_campaign=feed"
           }
         },
         {
           "platform": "Social",
-          "title": "Inside Ogilvy and CAA’s new platform for AI-generated celeb ads",
-          "desc": "The program, which is focused on extending opportunities for advertisers and celebrities, could usher in an era of even more celebrity faces in advertising.",
+          "title": "Have we hit peak branded Advent calendar, or is there room to innovate?",
+          "desc": "Marketing experts shared their tips for executing an Advent campaign without becoming the next Skims.",
           "when": "Hoy",
           "source": {
             "label": "Marketing Brew",
-            "url": "https://www.marketingbrew.com/stories/ogilvy-caa-echo-ai-generated-celeb-ad-platform?utm_source=&utm_medium=syndication&utm_campaign=feed"
+            "url": "https://www.marketingbrew.com/stories/branded-advent-calendar-strategy-innovation-skims?utm_source=&utm_medium=syndication&utm_campaign=feed"
           }
         },
         {
           "platform": "Social",
-          "title": "Morgan & Morgan expands monster sponsorship roster with Monster Jam truck",
-          "desc": "The injury law firm spends between $20 million and $30 million on sports sponsorships, Managing Partner Dan Morgan said.",
-          "when": "Hoy",
-          "source": {
-            "label": "Marketing Brew",
-            "url": "https://www.marketingbrew.com/stories/morgan-and-morgan-monster-jam-truck?utm_source=&utm_medium=syndication&utm_campaign=feed"
-          }
-        },
-        {
-          "platform": "Social",
-          "title": "How jewelry brands are looking to market diamonds as an everyday accessory",
-          "desc": "Brands like Ring Concierge and Zales recently ran campaigns with marathon runners as part of an effort to position the gemstones as more than a romance milestone.",
-          "when": "Hoy",
-          "source": {
-            "label": "Marketing Brew",
-            "url": "https://www.marketingbrew.com/stories/diamond-brand-marketing-everyday-wearability-zales-ring-concierge?utm_source=&utm_medium=syndication&utm_campaign=feed"
-          }
-        },
-        {
-          "platform": "Social",
-          "title": "Why Adobe’s first F1 deal embodies the brand’s new approach to sports",
-          "desc": "Adobe has integrated not only its branding, but its actual technology, into a slew of sports sponsorships this year.",
+          "title": "Inside Ritual’s push into perimenopause products",
+          "desc": "The brand estimates that 40% of the brand’s customers are going through perimenopause and is looking to address that with new supplements.",
           "when": "Hace 3d",
           "source": {
             "label": "Marketing Brew",
-            "url": "https://www.marketingbrew.com/stories/adobes-f1-sports-sponsorship?utm_source=&utm_medium=syndication&utm_campaign=feed"
+            "url": "https://www.marketingbrew.com/stories/ritual-perimenopause-products-marketing-strategy?utm_source=&utm_medium=syndication&utm_campaign=feed"
           }
         },
         {
           "platform": "Social",
-          "title": "How do you market a Hunger Games movie in these times?",
-          "desc": "“Sunrise on the Reaping” is a box-office hit—and its marketing campaign has prompted plenty of discourse about using glitz and glam to promote a movie with themes critiquing inequality.",
+          "title": "Coworking with Jonathan Chanti",
+          "desc": "He’s CEO and co-founder of Reign Maker Group.",
           "when": "Hace 3d",
           "source": {
             "label": "Marketing Brew",
-            "url": "https://www.marketingbrew.com/stories/hunger-games-sunrise-on-the-reaping-marketing-strategy?utm_source=&utm_medium=syndication&utm_campaign=feed"
+            "url": "https://www.marketingbrew.com/stories/coworking-with-jonathan-chanti?utm_source=&utm_medium=syndication&utm_campaign=feed"
           }
         },
         {
           "platform": "Social",
-          "title": "Nielsen Splits Into Four Units, Separating TV Data From Other Businesses",
-          "desc": "Nielsen will restructure into units focused on audience measurement, analytics, Gracenote, and new AI products.",
-          "when": "Hoy",
+          "title": "Agentic shopping accounted for a tiny percentage of sales in 2026. How big could it get in 2027?",
+          "desc": "While some experts are bullish on the potential, plenty of obstacles to growth remain.",
+          "when": "Hace 3d",
           "source": {
-            "label": "Adweek Social",
-            "url": "https://www.adweek.com/media/nielsen-splits-into-four-units-separating-tv-data-from-other-businesses/"
+            "label": "Marketing Brew",
+            "url": "https://www.marketingbrew.com/stories/agentic-shopping-growth-obstacles-to-adoption?utm_source=&utm_medium=syndication&utm_campaign=feed"
           }
         },
         {
           "platform": "Social",
-          "title": "So, About Those Gemini Ads: Google Is Hiring to Build Them",
-          "desc": "A DeepMind listing for a director of \"GeminiApp Monetization\" lays out an ad system built for a chatbot.",
-          "when": "Hoy",
+          "title": "The Vegas Golden Knights’ marketing aims to break tradition—and create new ones",
+          "desc": "Now in its 10th season, the NHL team is deploying community outreach initiatives like traveling hockey clinics, theme nights, merch drops, and even a customized car to connect with different kinds of hockey fans.",
+          "when": "Hace 5d",
           "source": {
-            "label": "Adweek Social",
-            "url": "https://www.adweek.com/media/google-gemini-ads-hiring-director/"
+            "label": "Marketing Brew",
+            "url": "https://www.marketingbrew.com/stories/vegas-golden-knights-marketing?utm_source=&utm_medium=syndication&utm_campaign=feed"
           }
         },
         {
           "platform": "Social",
-          "title": "Virtual Vanguard: Rebuilding the Marketing Team",
-          "desc": "The best marketing teams are organizing around capacity, not headcount. In November, Lara Vandenberg joined a group of ~10 Marketing Vanguard members for a discussion on what the future marketing [&hellip;]",
+          "title": "George Ivie Will Step Down as Media Rating Council CEO",
+          "desc": "He will step down at the end of 2027.",
           "when": "Hoy",
           "source": {
             "label": "Adweek Social",
-            "url": "https://www.adweek.com/brand-marketing/virtual-vanguard-rebuilding-the-marketing-team/"
+            "url": "https://www.adweek.com/media/george-ivie-will-step-down-as-media-rating-council-ceo/"
           }
         },
         {
           "platform": "Social",
-          "title": "Publicis&#8217; Le Truc Taps Ex-Ogilvy PR CEO to Lead New Social and Creator Practice",
-          "desc": "Julianna Richter will build out the platform that seeks to elevate the creator in modern marketing.",
+          "title": "Clear Channel Outdoor Makes Senior Leadership Changes",
+          "desc": "John Halley will take on additional responsibilities as chief commercial officer in the revamp.",
           "when": "Hoy",
           "source": {
             "label": "Adweek Social",
-            "url": "https://www.adweek.com/agencies/publicis-le-truc-taps-ex-ogilvy-pr-ceo-to-lead-new-social-and-creator-practice/"
+            "url": "https://www.adweek.com/media/clear-channel-outdoor-makes-senior-leadership-changes/"
+          }
+        },
+        {
+          "platform": "Social",
+          "title": "Wednesday, Dec. 9 Daily Cable News Ratings: MS NOW No.2 in Primetime Demo",
+          "desc": "Fox News finished in first place across the board.",
+          "when": "Hoy",
+          "source": {
+            "label": "Adweek Social",
+            "url": "https://www.adweek.com/tvnewser/wednesday-dec-9-2026-daily-cable-news-ratings/"
+          }
+        },
+        {
+          "platform": "Social",
+          "title": "Why Most Brand Rules Are Made Up ft. Hanna Andersson&#8217;s Grace Wong",
+          "desc": "A strong product cannot carry a weak brand experience forever.",
+          "when": "Hoy",
+          "source": {
+            "label": "Adweek Social",
+            "url": "https://www.adweek.com/brand-marketing/why-most-brand-rules-are-made-up-ft-hanna-anderssons-grace-wong/"
           }
         }
       ]
